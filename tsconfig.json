@@ -1,3 +1,4 @@
+
 {
   "compilerOptions": {
     "allowUnreachableCode": false,
@@ -6,10 +7,11 @@
     "inlineSources": true,
     "lib": ["dom", "es2017"],
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "Bundler",
     "noFallthroughCasesInSwitch": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
+    "rootDir": "./src",
     "outDir": "dist/esm",
     "pretty": true,
     "sourceMap": true,

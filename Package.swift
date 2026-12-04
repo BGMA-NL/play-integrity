@@ -2,11 +2,11 @@
 import PackageDescription
 
 let package = Package(
-    name: "CapacitorCommunityPlayIntegrity",
+    name: "BgmaNlPlayIntegrity",
     platforms: [.iOS(.v16)],
     products: [
         .library(
-            name: "CapacitorCommunityPlayIntegrity",
+            name: "BgmaNlPlayIntegrity",
             targets: ["CapacitorPlayIntegrityPlugin"])
     ],
     dependencies: [
